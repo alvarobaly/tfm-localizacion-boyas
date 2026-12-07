@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tfm-localizacion-boyas"
+version = "1.0.0"
+description = "TFM: localización del punto de impacto con una red de boyas acústicas (marco experimental)"
+authors = [{ name = "Alvaro Baly Diaz" }]
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy>=1.26,<3",
+    "scipy>=1.11,<2",
+    "pandas>=2.0,<4",
+    "matplotlib>=3.8,<4",
+    "scikit-learn>=1.3,<2",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab>=4"]
+diffwave = ["torch>=2.1"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

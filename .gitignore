@@ -1,0 +1,16 @@
+# Datos confidenciales: nunca se suben
+DATA/
+raw_data/
+*.npz
+*.mat
+# Resultados (contienen posiciones por disparo)
+results/
+*.pkl
+*.csv
+# Entorno
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.matplotlib-cache/
